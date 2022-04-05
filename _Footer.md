@@ -1,0 +1,1 @@
+[[120|https://www.wordproject.org/bibles/am/19/120.htm#0]]
